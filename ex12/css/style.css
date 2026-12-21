@@ -64,3 +64,54 @@ body {
   font-style: italic;
   margin: 16px 0;
 }
+
+#form-lich {
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  padding: 14px 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+.nhom-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #333;
+}
+
+.nhom-nhap input {
+  width: 68px;
+  padding: 5px 6px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.nhom-nhap input#input-nam {
+  width: 78px;
+}
+
+#form-lich button {
+  background-color: #546e7a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#form-lich button:hover {
+  background-color: #455a64;
+}
