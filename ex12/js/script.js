@@ -34,3 +34,18 @@ function inLich(ngay, thang, nam) {
   document.getElementById("hien-thi-ngay").textContent = ngay;
   document.getElementById("hien-thi-thu").textContent = thuTrongTuan;
 }
+
+// 3. Xử lý sự kiện submit biểu mẫu
+document.getElementById("form-lich").addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const ngay = parseInt(document.getElementById("input-ngay").value, 10);
+  const thang = parseInt(document.getElementById("input-thang").value, 10);
+  const nam = parseInt(document.getElementById("input-nam").value, 10);
+
+  inLich(ngay, thang, nam);
+});
+
+// Khởi chạy khi tải trang
+capNhatLoiChao();
+inLich(24, 12, 2026);
