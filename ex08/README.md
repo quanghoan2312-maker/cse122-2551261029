@@ -26,7 +26,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 ## Tệp chính
 
 - `index.html`: cấu trúc trang tin, menu chuyên mục và 4 chuyên mục nội dung.
-- `style.css`: giao diện, bố cục hai cột và giao diện cho màn hình nhỏ.
+- `css/style.css`: giao diện, bố cục hai cột và giao diện cho màn hình nhỏ.
 - `images/`: ảnh minh họa cho các bài viết (trầu cau, bữa cơm, dinh dưỡng, bỏ thuốc lá, ẩm thực).
 
 ## Tác giả
