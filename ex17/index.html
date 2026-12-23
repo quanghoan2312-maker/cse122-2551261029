@@ -43,7 +43,47 @@
           <div class="tb" id="tb-email" aria-live="polite"></div>
         </section>
 
+        <section class="truong">
+          <label for="matkhau">Mật khẩu</label>
+          <input
+            type="password"
+            id="matkhau"
+            name="matkhau"
+            required
+            minlength="6"
+            autocomplete="new-password"
+            aria-required="true"
+            aria-describedby="tb-matkhau"
+          />
+          <div class="tb" id="tb-matkhau" aria-live="polite"></div>
+        </section>
+
+        <section class="truong">
+          <label for="xacnhan">Xác nhận mật khẩu</label>
+          <input
+            type="password"
+            id="xacnhan"
+            name="xacnhan"
+            required
+            minlength="6"
+            autocomplete="new-password"
+            aria-required="true"
+            aria-describedby="tb-xacnhan"
+          />
+          <div class="tb" id="tb-xacnhan" aria-live="polite"></div>
+        </section>
+
+        <p
+          class="thanh-cong"
+          id="tb-thanh-cong"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></p>
+
+        <button type="submit">Đăng ký</button>
       </form>
     </main>
+    <script src="js/script.js" defer></script>
   </body>
 </html>
