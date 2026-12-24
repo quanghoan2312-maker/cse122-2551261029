@@ -14,3 +14,15 @@ const thayDoiHieuUng = (effect) => {
 
   anh.dataset.effect = effect;
 };
+
+cacNut.forEach((nut) => {
+  nut.addEventListener('click', () => {
+    const effect = nut.dataset.effect;
+    thayDoiHieuUng(effect);
+
+    const thongBao = document.querySelector('p.sr-only');
+    if (thongBao) {
+      thongBao.textContent = 'Hiệu ứng: ' + nut.textContent;
+    }
+  });
+});
