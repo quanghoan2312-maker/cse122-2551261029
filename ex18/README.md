@@ -29,6 +29,9 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 ## Tệp chính
 
+- `index.html`: cấu trúc bài viết, hình ảnh minh họa và danh sách món ngon miền Nam.
+- `css/style.css`: giao diện, bố cục bài viết và phần danh sách bên cạnh.
+- `images/Diendien.jpg`: hình ảnh minh họa bông điên điển.
 
 ## Tác giả
 
