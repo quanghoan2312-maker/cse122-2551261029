@@ -6,6 +6,7 @@ Trang bài viết giới thiệu về vẻ đẹp đồi cát Mũi Né, khí h�
 
 ## Minh họa
 
+![Ảnh minh họa](images/page_illustration.png)
 
 ## Cài đặt
 
