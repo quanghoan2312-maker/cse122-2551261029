@@ -51,3 +51,19 @@ h1 span {
 .cot-bai p + p {
   margin-top: 16px;
 }
+
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  font-size: 3em;
+  font-weight: 700;
+  line-height: 1;
+  padding-right: 8px;
+  color: var(--color-primary);
+}
+
+.anh img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
