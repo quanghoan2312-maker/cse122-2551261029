@@ -2,6 +2,7 @@
 
 ## Mô tả
 
+Trang bài viết giới thiệu về bông điên điển — món ngon mùa nước nổi ở Đồng bằng sông Cửu Long, kèm hình ảnh minh họa và danh sách các hương vị miền Nam.
 
 ## Minh họa
 
