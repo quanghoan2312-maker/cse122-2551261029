@@ -6,6 +6,7 @@ Trang bài viết giới thiệu về bông điên điển — món ngon mùa n�
 
 ## Minh họa
 
+![Ảnh minh họa](images/page_illustration.png)
 
 ## Cài đặt
 
