@@ -96,4 +96,62 @@
         }
     }
 
+    hoten.addEventListener("input", () => xuLyNhap(hoten, kiemTraHoTen));
+    email.addEventListener("input", () => xuLyNhap(email, kiemTraEmail));
+    matkhau.addEventListener("input", () => {
+        xuLyNhap(matkhau, kiemTraMatKhau);
+        if (daGui || daCham.xacnhan) {
+            hienThiKetQua(xacnhan, kiemTraXacNhan);
+        } else {
+            datTrungTinh(xacnhan);
+        }
+    });
+    xacnhan.addEventListener("input", () => xuLyNhap(xacnhan, kiemTraXacNhan));
+
+    const cacTruong = [
+        { input: hoten, kiemTra: kiemTraHoTen },
+        { input: email, kiemTra: kiemTraEmail },
+        { input: matkhau, kiemTra: kiemTraMatKhau },
+        { input: xacnhan, kiemTra: kiemTraXacNhan },
+    ];
+
+    cacTruong.forEach(({ input, kiemTra }) => {
+        input.addEventListener("blur", () => {
+            daCham[input.id] = true;
+            hienThiKetQua(input, kiemTra);
+        });
+    });
+
+    function datLaiForm() {
+        form.reset();
+        cacTruong.forEach(({ input }) => datTrungTinh(input));
+        daGui = false;
+        daCham.hoten = false;
+        daCham.email = false;
+        daCham.matkhau = false;
+        daCham.xacnhan = false;
+    }
+
+    form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        daGui = true;
+        anThongBao();
+
+        const ketQua = cacTruong.map(({ input, kiemTra }) =>
+            hienThiKetQua(input, kiemTra)
+        );
+
+        if (ketQua.every((x) => x === true)) {
+            if (thongBao) {
+                thongBao.textContent = "✓ Đăng ký thành công!";
+                thongBao.hidden = false;
+            }
+            datLaiForm();
+        } else {
+            const oLoi = cacTruong
+                .map(({ input }) => input)
+                .find((o) => o.classList.contains("loi"));
+            if (oLoi) oLoi.focus();
+        }
+    });
 })();
