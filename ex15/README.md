@@ -44,5 +44,5 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 ## Tác giả
 
-- **Mã sinh viên:** `2551261027`
-- **GitHub:** [TienHoa2007/cse122-2551261027](https://github.com/TienHoa2007/cse122-2551261027)
+- **Mã sinh viên:** `2551261029`
+- **GitHub:** [quanghoan2312-maker/cse122-2551261029](https://github.com/quanghoan2312-maker/cse122-2551261029)
