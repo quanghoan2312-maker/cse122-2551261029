@@ -12,3 +12,33 @@
     <script src="js/script.js" defer></script>
   </head>
   <body>
+    <svg
+      class="sr-only"
+      width="0"
+      height="0"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <filter id="song" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence
+          type="turbulence"
+          baseFrequency="0.01 0.06"
+          numOctaves="2"
+          result="noise"
+        >
+          <animate
+            attributeName="baseFrequency"
+            dur="6s"
+            repeatCount="indefinite"
+            values="0.01 0.06; 0.02 0.09; 0.01 0.06"
+          />
+        </feTurbulence>
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="noise"
+          scale="8"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+    </svg>
