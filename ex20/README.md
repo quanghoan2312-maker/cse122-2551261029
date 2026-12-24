@@ -2,6 +2,7 @@
 
 ## Mô tả
 
+Trang minh họa các hiệu ứng ảnh sử dụng CSS3 (kết hợp JavaScript tương tác) với hình ảnh hoa hồng.
 
 ## Minh họa
 
