@@ -52,3 +52,8 @@ h1 {
 .noi-dung p:last-child {
   margin-bottom: 0;
 }
+
+.nhan-do {
+  color: #c62828;
+  font-weight: 700;
+}
