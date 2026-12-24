@@ -10,6 +10,10 @@ Trang bài viết giới thiệu về vẻ đẹp đồi cát Mũi Né, khí h�
 
 ## Cài đặt
 
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: _Ritwick Dey_) từ mục Extensions (`Ctrl + Shift + X`).
 
 ## Cách sử dụng
 
