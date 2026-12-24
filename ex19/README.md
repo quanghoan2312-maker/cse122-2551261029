@@ -29,6 +29,9 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 ## Tệp chính
 
+- `index.html`: cấu trúc bài viết và hình ảnh minh họa đồi cát Mũi Né.
+- `css/style.css`: giao diện, bố cục trang và định dạng văn bản.
+- `images/muine.jpg`: hình ảnh minh họa đồi cát Mũi Né.
 
 ## Tác giả
 
