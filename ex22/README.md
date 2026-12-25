@@ -2,6 +2,7 @@
 
 ## Mô tả
 
+Trang giới thiệu và minh họa tính năng chuyển đổi chế độ Tối / Sáng sử dụng biến CSS (CSS Variables), chuyển màu mượt và JavaScript.
 
 ## Minh họa
 
