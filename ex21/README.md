@@ -2,6 +2,7 @@
 
 ## Mô tả
 
+Trang giao diện hệ thống bài tập Lập trình Web với banner, logo, các banner quảng cáo và bố cục nội dung.
 
 ## Minh họa
 
