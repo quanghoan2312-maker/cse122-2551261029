@@ -29,6 +29,9 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 ## Tệp chính
 
+- `index.html`: cấu trúc trang giới thiệu chế độ Tối / Sáng.
+- `css/style.css`: định nghĩa biến CSS và hiệu ứng chuyển màu mượt giữa hai chế độ.
+- `js/script.js`: xử lý chuyển đổi giữa chế độ Tối và Sáng.
 
 ## Tác giả
 
