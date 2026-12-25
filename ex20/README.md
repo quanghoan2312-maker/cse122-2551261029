@@ -29,6 +29,10 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 ## Tệp chính
 
+- `index.html`: cấu trúc trang minh họa hiệu ứng ảnh CSS3.
+- `css/style.css`: định dạng giao diện và các hiệu ứng CSS3 cho ảnh.
+- `js/script.js`: xử lý tương tác hiệu ứng trên trang.
+- `images/hoahong.gif`: hình ảnh hoa hồng dùng để minh họa hiệu ứng.
 
 ## Tác giả
 
