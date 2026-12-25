@@ -6,6 +6,7 @@ Trang giao diện hệ thống bài tập Lập trình Web với banner, logo, c
 
 ## Minh họa
 
+![Ảnh minh họa](images/page_illustration.png)
 
 ## Cài đặt
 
