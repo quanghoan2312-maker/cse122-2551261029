@@ -17,6 +17,15 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 ## Cách sử dụng
 
+- **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy bằng web server cục bộ (cần Python 3):** Chạy lệnh sau tại thư mục gốc repository:
+
+  ```bash
+  python -m http.server 8000
+  # mở http://localhost:8000/ex22/
+  ```
+
+- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem và thử chuyển đổi theme.
 
 ## Tệp chính
 
