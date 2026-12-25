@@ -29,6 +29,9 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 ## Tệp chính
 
+- `index.html`: cấu trúc trang hệ thống bài tập Lập trình Web.
+- `css/style.css`: định dạng giao diện và bố cục trang.
+- `images/`: chứa logo (`LogoTT.gif`), nền banner (`Nen_banner.jpg`) và ảnh quảng cáo (`Qcao01.gif`, `Qcao02.gif`).
 
 ## Tác giả
 
