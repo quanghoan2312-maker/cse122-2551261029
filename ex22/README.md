@@ -6,6 +6,7 @@ Trang giới thiệu và minh họa tính năng chuyển đổi chế độ Tố
 
 ## Minh họa
 
+![Ảnh minh họa](images/page_illustration.png)
 
 ## Cài đặt
 
